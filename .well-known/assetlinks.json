@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fuegovic.ha.twa",
+      "sha256_cert_fingerprints": [
+        "BE:B0:38:E6:AF:58:F4:44:F6:29:AC:A0:4A:AD:9A:F1:C2:74:5C:56:FE:10:7F:A2:B3:63:AC:C8:7B:A0:B6:07"
+      ]
+    }
+  }
+]
